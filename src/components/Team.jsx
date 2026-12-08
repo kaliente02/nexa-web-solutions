@@ -6,14 +6,14 @@ const MEMBERS = [
     name: "Engr. Rex Amido",
     role: "Full-Stack & Blockchain Developer",
     bio: "Manages the team and ensures your project is delivered on time and on budget.",
-    photo: "/images/team/team-0.png",
+    photo: "/images/team/team-0.jpg",
     badge: "Co-Founder / CFO"
   },
   {
     name: "Engr. Kims Cyra Rayel M. Moring",
     role: "Full-Stack & Blockchain Developer",
     bio: "Leads discovery, architecture and every client conversation, end to end.",
-    photo: "/images/team/team-1.png",
+    photo: "/images/team/team-1.jpg",
     badge: "Co-Founder / CEO"
   },
   {
