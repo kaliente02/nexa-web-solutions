@@ -3,11 +3,18 @@ import { revealDelay } from "../reveal.js";
 
 const MEMBERS = [
   {
+    name: "Engr. Rex Amido",
+    role: "Full-Stack & Blockchain Developer",
+    bio: "Manages the team and ensures your project is delivered on time and on budget.",
+    photo: "/images/team/team-0.png",
+    badge: "Co-Founder / CFO"
+  },
+  {
     name: "Engr. Kims Cyra Rayel M. Moring",
     role: "Full-Stack & Blockchain Developer",
     bio: "Leads discovery, architecture and every client conversation, end to end.",
     photo: "/images/team/team-1.png",
-    badge: "Founder"
+    badge: "Co-Founder / CEO"
   },
   {
     name: "Engr. John Lesther Dy",
@@ -26,6 +33,12 @@ const MEMBERS = [
     role: "UI/UX Designer",
     bio: "Shapes the look, feel and usability of every interface we ship.",
     photo: "/images/team/team-4.jpg"
+  },
+  {
+    name: "Engr. Rafael Anadon",
+    role: "Quality Assurance",
+    bio: "Tests every build and program across devices, wallets and clusters before launch.",
+    photo: "/images/team/team-5.jpg"
   }
 ];
 

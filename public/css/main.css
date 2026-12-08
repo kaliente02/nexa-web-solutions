@@ -29,8 +29,8 @@
 
   --radius: 18px;
   --radius-sm: 12px;
-  --container: 1200px;
-  --gutter: clamp(16px, 4vw, 32px);
+  --container: 1680px;
+  --gutter: clamp(16px, 4vw, 72px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -805,6 +805,8 @@ p {
   overflow-x: auto;
   counter-reset: line;
   white-space: normal;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.14) transparent;
 }
 
 .code-body .ln {
